@@ -14,22 +14,22 @@ This community project does not have leaders per se. We are here to facilitate c
 ! Contact
 |- 
 | Matt Brown
-| {{U|nmatt}}
+| nmatt
 | Project Lead
 | matt at nmatt.com
 |-
 | r3g3x
-| {{U|r3g3x}}
+| r3g3x
 | Developer
 |
 |-
 | Kees Cook
-| {{U|kees}}
+| kees
 | KSPP/Upstream Liaison, Developer
 | keescook at chromium.org
 |-
 | Daniel Micay
-| {{U|strcat}}
+| strcat
 | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd)
 | danielmicay@gmail.com
 |}
@@ -93,15 +93,15 @@ We welcome the following help
 |- 
 | Basic set of hardening patches for mainline
 | https://github.com/thestinger/linux-hardened
-| {{Yes|Yes}}
+| Yes
 |-
 | Hardened Kernel Project Patches 
 | https://github.com/thestinger/linux-hardened/releases
-| {{Yes|Yes}}
+| Yes
 |-
 | Unofficial forward ports of the last publicly available grsecurity patch
 | https://github.com/minipli/linux-unofficial_grsec/tree/linux-4.9.x-unofficial_grsec
-| {{No|No}}
+| No
 |}
 
 == Progress tracking ==
