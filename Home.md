@@ -1,7 +1,7 @@
-The Hardened Kernel Community Project is seeking to merge Grsecurity/PaX features into the upstream kernel.
+The Hardened Kernel Project is seeking to merge Grsecurity/PaX features into the upstream kernel.
 
-Hardened Kernel Community Project
----------------------------------
+Hardened Kernel Project
+-----------------------
 
 ### Project Facilitators
 
@@ -61,21 +61,21 @@ We do not have our own irc channel or mailing list. However we hangout/communica
 
 We welcome the following help
 
--   Testing
-    -   Grab the most recent patch and tell us if it works or not: <https://github.com/thestinger/linux-hardened/releases>
--   Feature Merges
-    -   We are currently working adding features to our out-of-tree patchset. Talk to one of us and let us know if there is a feature you want to work on.
--   Upstreaming
-    -   The long term goal is to get all security features from this project into the linux kernel itself.
+- Testing
+    - Grab the most recent patch and tell us if it works or not: <https://github.com/thestinger/linux-hardened/releases>
+- Feature Merges
+    - We are currently working adding features to our out-of-tree patchset. Talk to one of us and let us know if there is a feature you want to work on.
+- Upstreaming
+    - The long term goal is to get all security features from this project into the linux kernel itself.
 
 Code Repos and Patches
 ----------------------
 
-| Description                                                              | Link                                                                                  | HKP Repo |
-|--------------------------------------------------------------------------|---------------------------------------------------------------------------------------|----------|
-| Basic set of hardening patches for mainline                              | <https://github.com/thestinger/linux-hardened>                                        |          |
-| Hardened Kernel Project Patches                                          | <https://github.com/thestinger/linux-hardened/releases>                               |          |
-| Unofficial forward ports of the last publicly available grsecurity patch | <https://github.com/minipli/linux-unofficial_grsec/tree/linux-4.9.x-unofficial_grsec> |          |
+| Description | Link | HKP Repo |
+|---|---|---|
+| Basic set of hardening patches for mainline | <https://github.com/thestinger/linux-hardened> | Yes |
+| Hardened Kernel Project Patches | <https://github.com/thestinger/linux-hardened/releases> | Yes |
+| Unofficial forward ports of the last publicly available grsecurity patch | <https://github.com/minipli/linux-unofficial_grsec/tree/linux-4.9.x-unofficial_grsec> | No |
 
 Progress tracking
 -----------------
