@@ -7,40 +7,40 @@ Hardened Kernel Community Project
 
 This community project does not have leaders per se. We are here to facilitate communication between different parties working on security features for the upstream Linux kernel.
 
-| Contributor  | Nickname | Role                                                                                                                        | Contact                  |
-|--------------|----------|-----------------------------------------------------------------------------------------------------------------------------|--------------------------|
-| Matt Brown   | nmatt | Project Lead                                                                                                                | matt at nmatt.com        |
-| r3g3x        | r3g3x | Developer                                                                                                                   |                          |
-| Kees Cook    | kees | KSPP/Upstream Liaison, Developer                                                                                            | keescook at chromium.org |
-| Daniel Micay | strcat | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd) | danielmicay@gmail.com    |
+| Contributor  | Nickname | Role | Contact |
+|---|---|---|---|
+| Matt Brown   | nmatt | Project Lead | matt at nmatt.com |
+| r3g3x | r3g3x | Developer| |
+| Kees Cook | kees | KSPP/Upstream Liaison, Developer | keescook at chromium.org |
+| Daniel Micay | strcat | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd) | danielmicay@gmail.com |
 
 ### Why?
 
--   [Grsecurity is no longer providing public patches to the community.](https://grsecurity.net/passing_the_baton.php) As such we wish to continue the tradition they inspired of a culture that emphasizes security first before stability.
--   In recognizing the issues that security centric architectures may provide to end users, we hope to bridge hardened configurations and the needs of the average user community so that all may benefit.
+- [Grsecurity is no longer providing public patches to the community.](https://grsecurity.net/passing_the_baton.php) As such we wish to continue the tradition they inspired of a culture that emphasizes security first before stability.
+- In recognizing the issues that security centric architectures may provide to end users, we hope to bridge hardened configurations and the needs of the average user community so that all may benefit.
 
 ### Project Goals
 
 Our goals are:
 
--   Encourage and facilitate open source development of security features for the Linux kernel.
--   Track progress of development work.
--   Maintain a set of patches for security features that have not yet been merged into mainline.
--   Remain distribution agnostic. We want to focus on patches that affect Linux directly.
--   Work with the [KSPP.](http://kernsec.org/wiki/index.php/Kernel_Self_Protection_Project)
+- Encourage and facilitate open source development of security features for the Linux kernel.
+- Track progress of development work.
+- Maintain a set of patches for security features that have not yet been merged into mainline.
+- Remain distribution agnostic. We want to focus on patches that affect Linux directly.
+- Work with the [KSPP.](http://kernsec.org/wiki/index.php/Kernel_Self_Protection_Project)
 
 ### Philosophy
 
 All are welcome!
 
--   We need all the help we can get. Think you're lacking the skills? Feel like there's nothing you could do with your current skillset? Let us prove you wrong!
+- We need all the help we can get. Think you're lacking the skills? Feel like there's nothing you could do with your current skillset? Let us prove you wrong!
 
 ### Resources
 
--   Grsecurity archive: <https://github.com/nmatt0/grsec-archive>
--   Grsecurity documentation: <https://en.wikibooks.org/wiki/Grsecurity>
--   New to kernel development?: <http://kernelnewbies.org/>
--   Kernel-hardening mailing list: <http://www.openwall.com/lists/kernel-hardening/>
+- Grsecurity archive: <https://github.com/nmatt0/grsec-archive>
+- Grsecurity documentation: <https://en.wikibooks.org/wiki/Grsecurity>
+- New to kernel development?: <http://kernelnewbies.org/>
+- Kernel-hardening mailing list: <http://www.openwall.com/lists/kernel-hardening/>
 
 ### Get Involved
 
@@ -50,12 +50,12 @@ Want to contribute to the project? Here is how to get started.
 
 We do not have our own irc channel or mailing list. However we hangout/communicate in the following ways
 
--   irc
-    -   1.  pax on irc.oftc.net
+- irc
+    - #pax on irc.oftc.net
 
-    -   1.  gentoo-hardened on freenode
+    - #gentoo-hardened on freenode
 
--   [kernel hardening mailing list](http://www.openwall.com/lists/kernel-hardening/)
+- [kernel hardening mailing list](http://www.openwall.com/lists/kernel-hardening/)
 
 #### Contribute
 
