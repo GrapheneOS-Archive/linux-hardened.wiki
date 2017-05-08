@@ -12,7 +12,7 @@ This community project does not have leaders per se. We are here to facilitate c
 | Matt Brown   | nmatt | Project Lead | matt at nmatt.com |
 | r3g3x | r3g3x | Developer| |
 | Kees Cook | kees | KSPP/Upstream Liaison, Developer | keescook at chromium.org |
-| Daniel Micay | strcat | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd) | danielmicay@gmail.com |
+| Daniel Micay | strcat / thestinger | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd) | danielmicay@gmail.com |
 
 ### Why?
 
