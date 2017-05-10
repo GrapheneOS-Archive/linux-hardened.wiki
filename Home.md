@@ -50,9 +50,9 @@ Want to contribute to the project? Here is how to get started.
 
 We do not have our own irc channel or mailing list. However we hangout/communicate in the following ways
 
-- irc
+- Main IRC channel: ##linux-hardened on irc.freenode.net
 
-    - ##linux-hardened on irc.freenode.net (primary)
+- Relevant IRC channels:
 
     - #pax on irc.oftc.net
 
