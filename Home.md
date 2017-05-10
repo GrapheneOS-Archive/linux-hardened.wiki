@@ -51,9 +51,14 @@ Want to contribute to the project? Here is how to get started.
 We do not have our own irc channel or mailing list. However we hangout/communicate in the following ways
 
 - irc
+
+    - ##linux-hardened on irc.freenode.net (primary)
+
     - #pax on irc.oftc.net
 
-    - #gentoo-hardened on freenode
+    - #gentoo-hardened on irc.freenode.net
+
+    - #droidsec on irc.freenode.net
 
 - [kernel hardening mailing list](http://www.openwall.com/lists/kernel-hardening/)
 
