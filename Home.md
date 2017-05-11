@@ -1,4 +1,4 @@
-# Note: early stub content moved from the Gentoo wiki, and does yet reflect the project's goals or consensus, just brainstorming
+# Note: early stub content moved from the Gentoo wiki, and does yet reflect the project's goals or consensus. It's just brainstorming and isn't official documentation yet.
 
 The Hardened Kernel Project is seeking to merge Grsecurity/PaX features into the upstream kernel.
 
