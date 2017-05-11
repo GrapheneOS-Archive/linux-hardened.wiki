@@ -16,7 +16,7 @@ This community project does not have leaders per se. We are here to facilitate c
 
 ### Why?
 
-- [Grsecurity is no longer providing public patches to the community.](https://grsecurity.net/passing_the_baton.php) As such we wish to continue the tradition they inspired of a culture that emphasizes security first before stability.
+- [Grsecurity is no longer providing public patches to the community.](https://grsecurity.net/passing_the_baton.php)
 - In recognizing the issues that security centric architectures may provide to end users, we hope to bridge hardened configurations and the needs of the average user community so that all may benefit.
 
 ### Project Goals
