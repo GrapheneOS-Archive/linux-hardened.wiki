@@ -1,3 +1,17 @@
-* grsecurity RBAC
-* brk randomization improvements
-* architecture-specific code beyond x86_64 and arm64
+* grsecurity RBAC (alternatives like SELinux work well)
+* brk randomization improvements (hardened allocators don't use it in practice)
+* architecture-specific features outside of x86_64 and arm64 (legacy / niche)
+* SMEP / SMAP emulation for older x86_64 CPUs (legacy)
+* GRKERNSEC_SETXID
+* GRKERNSEC_DMESG (kernel.dmesg_restrict)
+* GRKERNSEC_HARDEN_PTRACE (kernel.yama.ptrace_scope)
+* GRKERNSEC_KSTACKOVERFLOW (VMAP_STACK)
+* GRKERNSEC_LINK (protected_hardlinks/protected_symlinks)
+* PAX_EMUTRAMP (legacy)
+* PAX_MPROTECT_COMPAT (legacy)
+* PAX_ELFRELOCS (legacy)
+* PAX_ETEXECRELOCS (legacy)
+* PAX_EMUPLT (legacy)
+* PAX_DLRESOLVE (legacy)
+* PAX_EI_PAX (legacy)
+* PAX_PT_PAX_FLAGS (legacy)
