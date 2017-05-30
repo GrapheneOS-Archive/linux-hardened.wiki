@@ -8,10 +8,11 @@ General order:
 1. backports from other trees before they get into master
 1. configuration changes (both Kconfig and default values in code without a config option)
    1. kernel self-protection options
-   2. userspace hardening options
+   1. userspace hardening options
 1. bug fixes
    1. buffer overflows caught by CONFIG_FORTIFY_SOURCE
-   2. function / function pointer type fixes for type-based CFI
+   1. function / function pointer type fixes for type-based CFI
+   1. other fixes
 1. const
 1. const-style __read_only usage
 1. __ro_after_init
