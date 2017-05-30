@@ -2,7 +2,7 @@
 * randomization of lower bits for brk (hardened allocators don't use it in practice and it would be easy to do this in an allocator using it)
 * architecture-specific features outside of x86_64 and arm64 (legacy / niche)
 * KERNEXEC/UDEREF for pre-Broadwell x86_64 CPUs (legacy)
-* GRKERNSEC_SETXID (niche, potentially a compatibility issue and not complete)
+* GRKERNSEC_SETXID (niche and not complete due to capabilities, etc. which can be a compatibility issue)
 * GRKERNSEC_DMESG (kernel.dmesg_restrict)
 * GRKERNSEC_HARDEN_PTRACE (kernel.yama.ptrace_scope)
 * GRKERNSEC_KSTACKOVERFLOW (VMAP_STACK)
