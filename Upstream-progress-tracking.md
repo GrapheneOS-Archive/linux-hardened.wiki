@@ -1,6 +1,3 @@
-# Upstream Progress Tracking
----
-
 ## Enforce non-executable kernel pages
 - grsecurity config: [CONFIG_PAX_KERNEXEC](https://en.wikibooks.org/w/index.php?title=Grsecurity/Appendix/Grsecurity_and_PaX_Configuration_Options#Enforce_non-executable_kernel_pages)
 - mainline config: N/A
