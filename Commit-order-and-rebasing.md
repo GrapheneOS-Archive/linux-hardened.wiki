@@ -2,6 +2,8 @@ The main development branch will be regularly rebased to clean up the code, impr
 
 Changes will be split up and ordered in a way that reduces the dependencies between them as much as possible. If multiple features share infrastructure, that should be in a separate commit rather than added by the first feature using the infrastructure. If changes touch the same area of code, the features that are most feasible to upstream should be ordered first so that they're the ones that are easiest to extract and upstream first.
 
+As much as possible will be landed upstream to reduce the maintenance burden and take advantage of the free code review. It will also push for more people to work on kernel security.
+
 General order:
 
 1. backports from torvalds/linux.git master
