@@ -1,5 +1,4 @@
 * grsecurity RBAC (alternatives like SELinux work well)
-* randomization of lower bits for brk (hardened allocators don't use it in practice and it would be easy to do this in an allocator using it)
 * architecture-specific features outside of x86_64 and arm64 (legacy / niche)
 * KERNEXEC/UDEREF for pre-Broadwell x86_64 CPUs (legacy)
 * GRKERNSEC_SETXID (niche)
