@@ -2,7 +2,7 @@ Pages:
 
 * [[Out of scope features]]
 * [[Upstream progress tracking]]
-* [[Commit order]]
+* [[Commit order and rebasing]]
 
 ---
 # Hardened Kernel Community Project
