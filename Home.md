@@ -69,12 +69,3 @@ We do not have our own irc channel or mailing list. However we hangout/communica
     - #droidsec on irc.freenode.net
 
 - [kernel hardening mailing list](http://www.openwall.com/lists/kernel-hardening/)
-
-# Code Repos and Patches
----
-
-| Description | Link | HKP Repo |
-|---|---|---|
-| Basic set of hardening patches for mainline | <https://github.com/thestinger/linux-hardened> | Yes |
-| Hardened Kernel Project Patches | <https://github.com/thestinger/linux-hardened/releases> | Yes |
-| Unofficial forward ports of the last publicly available grsecurity patch | <https://github.com/minipli/linux-unofficial_grsec/tree/linux-4.9.x-unofficial_grsec> | No |
