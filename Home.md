@@ -44,8 +44,6 @@ We do not have our own irc channel or mailing list. However we hangout/communica
 
 - Relevant IRC channels:
 
-    - #pax on irc.oftc.net
-
     - #gentoo-hardened on irc.freenode.net
 
     - #droidsec on irc.freenode.net
