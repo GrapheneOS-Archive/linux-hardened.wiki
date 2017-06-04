@@ -22,11 +22,6 @@ This community project does not have leaders per se. We are here to facilitate c
 | Kees Cook | kees | KSPP/Upstream Liaison, Developer | keescook at chromium.org |
 | Daniel Micay | strcat / thestinger | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd) | danielmicay@gmail.com |
 
-## Why?
-
-- [Grsecurity is no longer providing public patches to the community.](https://grsecurity.net/passing_the_baton.php)
-- In recognizing the issues that security centric architectures may provide to end users, we hope to bridge hardened configurations and the needs of the average user community so that all may benefit.
-
 ## Project Goals
 
 Our goals are:
