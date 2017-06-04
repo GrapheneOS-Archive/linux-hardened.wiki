@@ -11,17 +11,6 @@ Pages:
 
 **Note**: early stub content moved from the Gentoo wiki, and does not yet reflect the project's goals or consensus. It's just brainstorming and isn't official documentation yet. Even the first sentence below is from before multiple people were involved and a repository existed. The code already contradicts it since it isn't just PaX / grsecurity features and will be doing a lot more of that. The default branch and tags are distinct from any upstreaming effort. That will be in topic branches, like the current fortify branch and the dozen tiny things that landed in upstream trees already. See https://github.com/thestinger/linux-hardened for something official, not this yet.
 
-## Project Facilitators
-
-This community project does not have leaders per se. We are here to facilitate communication between different parties working on security features for the upstream Linux kernel.
-
-| Contributor  | Nickname | Role | Contact |
-|---|---|---|---|
-| Matt Brown   | nmatt | Project Lead | matt at nmatt.com |
-| r3g3x | r3g3x | Developer| |
-| Kees Cook | kees | KSPP/Upstream Liaison, Developer | keescook at chromium.org |
-| Daniel Micay | strcat / thestinger | CopperheadOS project lead, Arch Linux linux-hardened package maintainer (previously linux-grsec/linux-grsec-lts/gradm/paxd) | danielmicay@gmail.com |
-
 ## Project Goals
 
 Our goals are:
