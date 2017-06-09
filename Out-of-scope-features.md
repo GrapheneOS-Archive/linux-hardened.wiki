@@ -16,3 +16,4 @@
 * PAX_PT_PAX_FLAGS (legacy)
 * GRKERNSEC_PROC_USER (hidepid=2)
 * GRKERNSEC_PROC_USERGROUP (hidepid=2,gid=proc)
+* Features overlapping with SELinux are not out-of-scope, but they're very low priority for linux-hardened. In most cases they should just be attempted upstream.
