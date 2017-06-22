@@ -74,6 +74,7 @@
 - grsecurity config: [CONFIG_GRKERNSEC_KSTACKOVERFLOW](https://en.wikibooks.org/wiki/Grsecurity/Appendix/Grsecurity_and_PaX_Configuration_Options#Prevent_kernel_stack_overflows) (x86\_64 only)
 - mainline config: CONFIG_VMAP_STACK (x86_64 only)
 - upstream: Complete
+- notes: VMAP_STACK provides comparable protection to KSTACKOVERFLOW alone. A secondary feature is required to guarantee that variable-length arrays cannot hop over the guard page: either the STACKLEAK alloca checks or -fstack-check. VMAP_STACK takes the original KSTACKOVERFLOW approach of breaking compatibility with uses of DMA on stack memory which was already considered a bug but is used in practice by various drivers. The approach for KSTACKOVERFLOW was changed after many DMA on stack bugs were found, including by users in production. However, as an enabled by default feature in mainline, VMAP_STACK was able to get away with the aggressive approach since any drivers that are actually in use with mainline kernel are forced to adapt.
 
 ## Linking restrictions
 - grsecurity config: [CONFIG_GRKERNSEC_LINK](https://en.wikibooks.org/wiki/Grsecurity/Appendix/Grsecurity_and_PaX_Configuration_Options#Linking_restrictions)
