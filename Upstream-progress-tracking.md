@@ -100,11 +100,17 @@
 - upstream: Partial
 - notes: SELinux and other MAC implementations can do this on a fine-grained level, but there's no toggle not tied to MAC
 
+## Disabling slub merging
+
+- grsecurity config: always enabled
+- mainline config: CONFIG_SLAB_MERGE_DEFAULT=n
+- upstream: Done
+
 ## Slub freelist random XOR
-- grsecurity config: no config
+- grsecurity config: always enabled
 - mainline config: None
 - upstream: Not Implemented
-- notes: grsecurity slub freelist random XOR mangling (no configuration option)
+- notes: grsecurity slub freelist random XOR mangling (no configuration option), upstreamed implementation uses a per-cache random value instead of a __latent_entropy global
 
 ## List manipulation checking
 - grsecurity config: no config
