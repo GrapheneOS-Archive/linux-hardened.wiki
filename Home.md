@@ -1,7 +1,6 @@
 Pages:
 
 * [[Commit order and rebasing]]
-* [[Extracting changes from PaX and grsecurity]]
 * [[Out of scope features]]
 * [[Upstream progress tracking]]
 
