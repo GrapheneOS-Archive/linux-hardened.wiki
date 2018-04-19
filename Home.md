@@ -2,7 +2,6 @@ Pages:
 
 * [[Commit order and rebasing]]
 * [[Out of scope features]]
-* [[Upstream progress tracking]]
 
 ---
 # Introduction
