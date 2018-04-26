@@ -4,7 +4,7 @@ In general, the following classes of features are considered out-of-scope:
 
 Specifically:
 
-* grsecurity RBAC (SELinux works well)
+* grsecurity RBAC (SELinux works well and is more flexible / powerful, at the expense of being more complex and harder to learn)
 * architecture-specific features outside of x86_64 and arm64 (legacy / niche)
 * KERNEXEC/UDEREF for pre-Broadwell x86_64 CPUs (legacy)
 * GRKERNSEC_SETXID (niche)
