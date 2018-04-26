@@ -1,6 +1,6 @@
 In general, the following classes of features are considered out-of-scope:
 
-* Features already provided by SELinux or Yama
+* Features already provided by the core kernel, SELinux or Yama in an adequate way
 
 Specifically:
 
