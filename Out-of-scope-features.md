@@ -4,6 +4,7 @@
 * GRKERNSEC_SETXID (niche)
 * GRKERNSEC_DMESG (kernel.dmesg_restrict)
 * GRKERNSEC_HARDEN_PTRACE (kernel.yama.ptrace_scope)
+* GRKERNSEC_HARDEN_TTY (can make ioctl whitelists with SELinux)
 * GRKERNSEC_KSTACKOVERFLOW (VMAP_STACK)
 * GRKERNSEC_LINK (protected_hardlinks/protected_symlinks)
 * PAX_EMUTRAMP (legacy)
