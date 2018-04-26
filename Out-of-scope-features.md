@@ -1,3 +1,9 @@
+In general, the following classes of features are considered out-of-scope:
+
+* Features already provided by SELinux or Yama
+
+Specifically:
+
 * grsecurity RBAC (alternatives like SELinux work well)
 * architecture-specific features outside of x86_64 and arm64 (legacy / niche)
 * KERNEXEC/UDEREF for pre-Broadwell x86_64 CPUs (legacy)
@@ -17,4 +23,3 @@
 * PAX_PT_PAX_FLAGS (legacy)
 * GRKERNSEC_PROC_USER (hidepid=2)
 * GRKERNSEC_PROC_USERGROUP (hidepid=2,gid=proc)
-* Features overlapping with SELinux and other MAC systems are not out-of-scope, but they're very low priority for linux-hardened. In most cases they should be attempted upstream before considering carrying them here. The priority is a bit higher if *only* SELinux can do it rather than most MAC systems, such as code injection / modification policy.
